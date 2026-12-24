@@ -1,0 +1,37 @@
+---
+// Cloudflare Pages serves dist/404.html with a 404 status for any path that isn't a page.
+// Without this file Pages treats the site as a single-page app and answers 200 with the homepage.
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found · SessionGuard</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230a0a0a'/><text y='24' x='4' font-size='22' fill='%2322c55e'>S</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="max-w-3xl mx-auto px-6">
+      <Nav />
+      <main>
+        <section class="pt-20 pb-16">
+          <p class="font-mono text-sm text-muted mb-6 tracking-wide">404</p>
+          <h1 class="font-mono text-3xl font-semibold leading-tight mb-8" style="color: #e8e8e8;">Page not found</h1>
+          <p class="text-base leading-relaxed mb-10" style="color: #aaaaaa; max-width: 600px;">
+            There's no page at this address. It may have moved, or the link may be mistyped.
+          </p>
+          <p class="font-mono text-sm"><a href="/" style="color: #22c55e;">← Back to SessionGuard</a></p>
+        </section>
+      </main>
+      <Footer />
+    </div>
+  </body>
+</html>
